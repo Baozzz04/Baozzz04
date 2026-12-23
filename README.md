@@ -1,6 +1,6 @@
 # Hey, I'm Bao Nguyen
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=60A5FA&width=650&height=35&lines=Software+Engineer;Backend+%26+Distributed+Systems;AI+Infrastructure+%26+Agentic+Systems)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=60A5FA&width=760&height=42&lines=Software+Engineer;Backend+%26+Distributed+Systems;AI+Infrastructure+%26+Agentic+Systems)
 
 I am pursuing an **M.S. in Computer Science at UMass Amherst**, where I also completed my B.S. in Computer Science and Mathematics. Previously, I worked on real-time backend systems at **Agilysys**, AI agents at **MedLaunch Concepts**, scalable RAG pipelines at **FinBud AI**, and full-stack applications at **FPT Software**.
 
@@ -14,9 +14,13 @@ My interests include distributed systems, backend infrastructure, AI agents, and
 ## Selected Work
 
 <p>
-  <a href="https://github.com/Baozzz04/insight-loop"><img width="32%" src="./assets/insightloop.svg" alt="InsightLoop: HackNYU-winning on-device AI tutor"></a>
-  <a href="https://github.com/Baozzz04/med-rag"><img width="32%" src="./assets/med-rag.svg" alt="Med-RAG: AWS serverless compliance document retrieval"></a>
-  <a href="https://github.com/Baozzz04/rlo-dp"><img width="32%" src="./assets/rlo-dp.svg" alt="RLO-DP: interactive dynamic programming learning platform"></a>
+  <a href="https://github.com/Baozzz04/insight-loop"><img width="100%" src="./assets/insightloop.svg" alt="InsightLoop: HackNYU-winning AI tutor with on-device NPU inference. Python, FastAPI, and Whisper. View project."></a>
+</p>
+<p>
+  <a href="https://github.com/Baozzz04/med-rag"><img width="100%" src="./assets/med-rag.svg" alt="Med-RAG: serverless compliance RAG and document retrieval on AWS. Python, AWS, and RAG. View project."></a>
+</p>
+<p>
+  <a href="https://github.com/Baozzz04/rlo-dp"><img width="100%" src="./assets/rlo-dp.svg" alt="RLO-DP: an interactive dynamic programming learning platform. JavaScript and React. View project."></a>
 </p>
 
 ## Technology Stack
