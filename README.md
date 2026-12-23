@@ -14,13 +14,9 @@ My interests include distributed systems, backend infrastructure, AI agents, and
 ## Selected Work
 
 <p>
-  <a href="https://github.com/Baozzz04/insight-loop"><img width="100%" src="./assets/insightloop.svg" alt="InsightLoop: HackNYU-winning AI tutor with on-device NPU inference. Python, FastAPI, and Whisper. View project."></a>
-</p>
-<p>
-  <a href="https://github.com/Baozzz04/med-rag"><img width="100%" src="./assets/med-rag.svg" alt="Med-RAG: serverless compliance RAG and document retrieval on AWS. Python, AWS, and RAG. View project."></a>
-</p>
-<p>
-  <a href="https://github.com/Baozzz04/rlo-dp"><img width="100%" src="./assets/rlo-dp.svg" alt="RLO-DP: an interactive dynamic programming learning platform. JavaScript and React. View project."></a>
+  <a href="https://github.com/Baozzz04/insight-loop"><img width="260" src="./assets/insightloop.svg" alt="InsightLoop: HackNYU-winning AI tutor with on-device NPU inference. Python, FastAPI, and Whisper. View project."></a>
+  <a href="https://github.com/Baozzz04/med-rag"><img width="260" src="./assets/med-rag.svg" alt="Med-RAG: serverless compliance RAG and document retrieval on AWS. Python, AWS, and RAG. View project."></a>
+  <a href="https://github.com/Baozzz04/rlo-dp"><img width="260" src="./assets/rlo-dp.svg" alt="RLO-DP: an interactive dynamic programming learning platform. JavaScript and React. View project."></a>
 </p>
 
 ## Technology Stack

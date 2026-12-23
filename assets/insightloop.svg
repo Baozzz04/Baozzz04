@@ -1,59 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="252" viewBox="0 0 720 252" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="224" viewBox="0 0 320 224" role="img" aria-labelledby="title desc">
   <title id="title">InsightLoop</title>
   <desc id="desc">HackNYU-winning AI tutor. On-device NPU inference. Python, FastAPI, Whisper. View project.</desc>
-  <defs>
+  <defs xmlns="http://www.w3.org/2000/svg">
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#141e2c"/>
-      <stop offset="1" stop-color="#0d141f"/>
+      <stop stop-color="#141e2c" />
+      <stop offset="1" stop-color="#0d141f" />
     </linearGradient>
     <radialGradient id="glow" cx="85%" cy="30%" r="65%">
-      <stop stop-color="#78adff" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#78adff" stop-opacity="0"/>
+      <stop stop-color="#78adff" stop-opacity=".09" />
+      <stop offset="1" stop-color="#78adff" stop-opacity="0" />
     </radialGradient>
   </defs>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .category { font-size: 12px; font-weight: 600; letter-spacing: 1.8px; }
-    .project-title { font-size: 36px; font-weight: 700; letter-spacing: -1px; }
-    .description { font-size: 20px; }
-    .detail { font-size: 18px; }
-    .technology { font-size: 14px; }
-    .open { font-size: 13px; font-weight: 500; }
-    @media (max-width: 480px) {
-      .category { font-size: 20px; letter-spacing: 1.5px; }
-      .project-title { font-size: 48px; }
-      .description, .detail { font-size: 30px; }
-      .technology { font-size: 26px; }
-      .illustration, .open, .number { display: none; }
-    }
+    .category { font-size: 9.5px; font-weight: 600; letter-spacing: 1px; }
+    .project-title { font-size: 28px; font-weight: 700; letter-spacing: -.7px; }
+    .description { font-size: 16px; }
+    .detail { font-size: 14px; }
+    .technology { font-size: 13px; }
   </style>
-  <rect x=".75" y=".75" width="718.5" height="250.5" rx="18" fill="url(#background)" stroke="#2d3b4e" stroke-width="1.5"/>
-  <rect x="1.5" y="1.5" width="717" height="249" rx="17" fill="url(#glow)"/>
-  <rect x="28" y="25" width="30" height="30" rx="9" fill="#78adff" fill-opacity=".12"/>
-  <g transform="translate(33 30)" fill="none" stroke="#78adff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2 10h4l3-7 4 14 3-7h4"/>
+  <rect x=".75" y=".75" width="318.5" height="222.5" rx="14" fill="url(#background)" stroke="#2d3b4e" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="317" height="221" rx="13" fill="url(#glow)"/>
+  <rect x="19" y="19" width="30" height="30" rx="9" fill="#78adff" fill-opacity=".12"/>
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(24 24)" fill="none" stroke="#78adff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 10h4l3-7 4 14 3-7h4" />
   </g>
-  <text class="category" x="70" y="45" fill="#78adff">EDGE AI</text>
-  <text class="number" x="690" y="44" text-anchor="end" font-size="12" letter-spacing="2" fill="#71839b">01</text>
-  <text class="project-title" x="28" y="101" fill="#f0f4fa">InsightLoop</text>
-  <text class="description" x="28" y="139" fill="#dce5f1">HackNYU-winning AI tutor</text>
-  <text class="detail" x="28" y="170" fill="#a7b6cb">On-device NPU inference</text>
-  <g class="illustration" fill="none" stroke="#78adff" color="#78adff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <text class="category" x="59" y="38" fill="#78adff">EDGE AI</text>
+  <text x="299" y="37" text-anchor="end" font-size="10" letter-spacing="1" fill="#71839b">01</text>
+  <g xmlns="http://www.w3.org/2000/svg" class="illustration" fill="none" stroke="#78adff" color="#78adff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(-3 40) scale(.45)" opacity=".32">
     <g fill="#78adff" stroke="none" opacity=".06">
-      <circle cx="600" cy="106" r="87"/>
+      <circle cx="600" cy="106" r="87" />
     </g>
     <g fill="none">
-      <path d="M570 58V44m20 14V44m20 14V44m20 14V44M570 154v14m20-14v14m20-14v14m20-14v14M548 78h-14m14 20h-14m14 20h-14m14 20h-14M652 78h14m-14 20h14m-14 20h14m-14 20h14" stroke-opacity=".45"/>
-      <rect x="548" y="56" width="104" height="100" rx="19" fill="#14243c"/>
-      <rect x="561" y="69" width="78" height="74" rx="11" stroke-opacity=".35"/>
-      <path d="M573 107h12l7-18 11 35 8-22h16" stroke-width="2.5"/>
-      <circle cx="532" cy="56" r="3" fill="currentColor" stroke="none"/>
-      <circle cx="668" cy="156" r="3" fill="currentColor" stroke="none"/>
-      <text x="600" y="189" text-anchor="middle" fill="#78adff" stroke="none" font-size="10" letter-spacing="2">ON-DEVICE INFERENCE</text>
-    </g>
+      <path d="M570 58V44m20 14V44m20 14V44m20 14V44M570 154v14m20-14v14m20-14v14m20-14v14M548 78h-14m14 20h-14m14 20h-14m14 20h-14M652 78h14m-14 20h14m-14 20h14m-14 20h14" stroke-opacity=".45" />
+      <rect x="548" y="56" width="104" height="100" rx="19" fill="#14243c" />
+      <rect x="561" y="69" width="78" height="74" rx="11" stroke-opacity=".35" />
+      <path d="M573 107h12l7-18 11 35 8-22h16" stroke-width="2.5" />
+      <circle cx="532" cy="56" r="3" fill="currentColor" stroke="none" />
+      <circle cx="668" cy="156" r="3" fill="currentColor" stroke="none" />
+      </g>
   </g>
-  <path d="M28 199H692" stroke="#2a3647"/>
-  <text class="technology" x="28" y="231" fill="#78adff">Python  ·  FastAPI  ·  Whisper</text>
-  <text class="open" x="647" y="231" text-anchor="end" fill="#b9c8db">View project</text>
-  <path d="M666 232l13-13m-12 0h12v12" fill="none" stroke="#78adff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="project-title" x="20" y="100" fill="#f0f4fa">InsightLoop</text>
+  <text class="description" x="20" y="135" fill="#dce5f1">HackNYU-winning AI tutor</text>
+  <text class="detail" x="20" y="159" fill="#a7b6cb">On-device NPU inference</text>
+  <path d="M20 180H300" stroke="#2a3647"/>
+  <text class="technology" x="20" y="207" fill="#78adff">Python  ·  FastAPI  ·  Whisper</text>
+  <path d="M285 208l12-12m-11 0h11v11" fill="none" stroke="#78adff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
