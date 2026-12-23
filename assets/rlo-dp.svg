@@ -43,10 +43,10 @@
         </g>
       </g>
   </g>
-  <text class="project-title" x="20" y="100" fill="#f0f4fa">RLO-DP</text>
-  <text class="description" x="20" y="135" fill="#dce5f1">Dynamic programming</text>
-  <text class="detail" x="20" y="159" fill="#a7b6cb">An interactive learning platform</text>
-  <path d="M20 180H300" stroke="#2a3647"/>
-  <text class="technology" x="20" y="207" fill="#b4a2fa">JavaScript  ·  React</text>
-  <path d="M285 208l12-12m-11 0h11v11" fill="none" stroke="#b4a2fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="project-title" x="20" y="88" fill="#f0f4fa">RLO-DP</text>
+  <text class="description" x="20" y="130" fill="#dce5f1">Dynamic programming</text>
+  <text class="detail" x="20" y="162" fill="#a7b6cb">An interactive learning platform</text>
+  <path d="M20 187H300" stroke="#2a3647"/>
+  <text class="technology" x="20" y="211" fill="#b4a2fa">JavaScript  ·  React</text>
+  <path d="M285 212l12-12m-11 0h11v11" fill="none" stroke="#b4a2fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

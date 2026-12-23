@@ -40,10 +40,10 @@
       <circle cx="668" cy="156" r="3" fill="currentColor" stroke="none" />
       </g>
   </g>
-  <text class="project-title" x="20" y="100" fill="#f0f4fa">InsightLoop</text>
-  <text class="description" x="20" y="135" fill="#dce5f1">HackNYU-winning AI tutor</text>
-  <text class="detail" x="20" y="159" fill="#a7b6cb">On-device NPU inference</text>
-  <path d="M20 180H300" stroke="#2a3647"/>
-  <text class="technology" x="20" y="207" fill="#78adff">Python  ·  FastAPI  ·  Whisper</text>
-  <path d="M285 208l12-12m-11 0h11v11" fill="none" stroke="#78adff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="project-title" x="20" y="88" fill="#f0f4fa">InsightLoop</text>
+  <text class="description" x="20" y="130" fill="#dce5f1">HackNYU-winning AI tutor</text>
+  <text class="detail" x="20" y="162" fill="#a7b6cb">On-device NPU inference</text>
+  <path d="M20 187H300" stroke="#2a3647"/>
+  <text class="technology" x="20" y="211" fill="#78adff">Python  ·  FastAPI  ·  Whisper</text>
+  <path d="M285 212l12-12m-11 0h11v11" fill="none" stroke="#78adff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
